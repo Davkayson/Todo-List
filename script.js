@@ -4,54 +4,58 @@ const btn = document.getElementById('add-btn');
 const textDisplay = document.getElementById('text-display');
 const deleteBtn = document.querySelectorAll('.delete-btn');
 
-const todoList = ['make dinner', 'wash dishes'];
+const todoList = [{ name: '', date: '' }];
+
+
 
 const addTodoList = () => {
   let todoHTML = '';
   for (i = 0; i < todoList.length; i++) {
-    const todo = todoList[i];
+    const todoObj = todoList[i];
+    const name = todoObj.name;
+    const date = todoObj.date;
     const html = `<p>
-    ${todo}
+    ${name} ${date}
     <button class="delete-btn">Delete</button>
-    </p>`
+    </p>`;
     todoHTML += html;
   }
   console.log(todoHTML);
   textDisplay.innerHTML = `${todoHTML}`
 
-  deleteBtn.forEach((deleteButton, index) => {
+  document.querySelectorAll('.delete-btn').forEach((deleteButton, i) => {
     deleteButton.addEventListener('click', () => {
-      todo.splice(index, 1)
-      getName();
+      todoList.splice(i, 1);
       addTodoList();
     })
   })
-
 }
-
-
-
-
 
 
 
 
 const getName = () => {
-  const name = nameItem.value;
+  const nameText = nameItem.value;
   nameItem.value = '';
-  todoList.push(name)
-  console.log(todoList);
+  const dateValue = dueDate.value;
+  // console.log(nameText)
+  // console.log(dateValue);
+  todoList.push({
+    name: nameText,
+    date: dateValue
+  });
+  // console.log(todoList);
 }
 
 
 
-// btn.addEventListener('click', getName);
-// btn.addEventListener('click', addTodoList);
 
-btn.addEventListener('click', (e) => {
+
+  ;
+
+btn.addEventListener('click', () => {
   getName();
   addTodoList();
-  console.log(deleteBtn);
 })
 
 
