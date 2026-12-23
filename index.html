@@ -8,15 +8,26 @@
   </head>
   <body>
     <h3>Todo List</h3>
-    <div>
+    <div class="todo-list-grid">
       <input
         type="text"
         placeholder="Todo name"
         id="text-name"
         name="textName"
       />
-      <input type="date" id="due-date" name="dueDate" />
+      <input
+        type="date"
+        id="due-date"
+        class="start-date-input"
+        name="dueDate"
+      />
       <button id="add-btn">Add</button>
+
+      <div class="todo-list-heading">
+        <span>Name</span>
+        <span>Start Date</span>
+        <span></span>
+      </div>
     </div>
     <div id="text-display" class="displayed-text"></div>
     <script src="script.js"></script>

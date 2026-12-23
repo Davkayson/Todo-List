@@ -1,0 +1,26 @@
+body {
+  font-family: Arial;
+}
+
+.todo-list-grid,
+.displayed-text,
+.todo-list-heading {
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  gap: 1rem;
+}
+
+.todo-list-grid {
+  margin-bottom: 0.5rem;
+}
+
+input,
+#add-btn {
+  padding: 0.2rem;
+}
+
+.todo-list-heading {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}

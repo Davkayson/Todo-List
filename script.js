@@ -14,10 +14,11 @@ const addTodoList = () => {
     const todoObj = todoList[i];
     const name = todoObj.name;
     const date = todoObj.date;
-    const html = `<p>
-    ${name} ${date}
+    const html = `
+    <div> ${name}</div>
+    <div> ${date}</div>
     <button class="delete-btn">Delete</button>
-    </p>`;
+    </div>`;
     todoHTML += html;
   }
   console.log(todoHTML);
