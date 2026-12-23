@@ -4,7 +4,7 @@ const btn = document.getElementById('add-btn');
 const textDisplay = document.getElementById('text-display');
 const deleteBtn = document.querySelectorAll('.delete-btn');
 
-const todoList = [{ name: '', date: '' }];
+const todoList = [];
 
 
 
@@ -38,8 +38,6 @@ const getName = () => {
   const nameText = nameItem.value;
   nameItem.value = '';
   const dateValue = dueDate.value;
-  // console.log(nameText)
-  // console.log(dateValue);
   todoList.push({
     name: nameText,
     date: dateValue
@@ -50,13 +48,10 @@ const getName = () => {
 
 
 
-
-  ;
-
 btn.addEventListener('click', () => {
   getName();
   addTodoList();
-})
+});
 
 
 
